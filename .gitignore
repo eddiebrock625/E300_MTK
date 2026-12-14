@@ -1,0 +1,17 @@
+# OS metadata
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# IDE & temporary files
+.idea/
+.vscode/
+*.tmp
+*.bak
+
+# Large firmware / recovery images (if added later)
+*.img
+*.bin
+*.tar
+*.zip
+*.7z

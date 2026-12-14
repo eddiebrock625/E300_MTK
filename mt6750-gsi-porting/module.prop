@@ -1,0 +1,6 @@
+id=mt6750-audio-fix
+name=MT6750 GSI Audio Fix
+version=v1.0
+versionCode=1
+author=Antigravity
+description=Fixes boot loop and deadlock by bypassing optional audio effect HAL on MT6750 Android 8.1 GSI.
